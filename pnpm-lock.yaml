@@ -34,8 +34,8 @@ importers:
         specifier: ^9.18.0
         version: 9.38.0
       happy-dom:
-        specifier: ^20.0.5
-        version: 20.0.5
+        specifier: ^20.0.11
+        version: 20.0.11
       jsdom:
         specifier: ^27.0.0
         version: 27.0.0(postcss@8.5.6)
@@ -53,7 +53,7 @@ importers:
         version: 8.46.1(eslint@9.38.0)(typescript@5.9.3)
       vitest:
         specifier: ^3.2.4
-        version: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.5)(jsdom@27.0.0(postcss@8.5.6))
+        version: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.11)(jsdom@27.0.0(postcss@8.5.6))
 
   packages/core:
     dependencies:
@@ -75,7 +75,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^3.2.4
-        version: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.5)(jsdom@27.0.0(postcss@8.5.6))
+        version: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.11)(jsdom@27.0.0(postcss@8.5.6))
 
 packages:
 
@@ -690,8 +690,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@20.19.22':
-    resolution: {integrity: sha512-hRnu+5qggKDSyWHlnmThnUqg62l29Aj/6vcYgUaSFL9oc7DVjeWEQN3PRgdSc6F8d9QRMWkf36CLMch1Do/+RQ==}
+  '@types/node@20.19.25':
+    resolution: {integrity: sha512-ZsJzA5thDQMSQO788d7IocwwQbI8B5OPzmqNvpf3NY/+MHDAS759Wo0gd2WQeXYt5AAAQjzcrTVC6SKCuYgoCQ==}
 
   '@types/node@22.18.11':
     resolution: {integrity: sha512-Gd33J2XIrXurb+eT2ktze3rJAfAp9ZNjlBdh4SVgyrKEOADwCbdUDaK7QgJno8Ue4kcajscsKqu6n8OBG3hhCQ==}
@@ -1106,8 +1106,8 @@ packages:
   graphemer@1.4.0:
     resolution: {integrity: sha512-EtKwoO6kxCL9WO5xipiHTZlSzBm7WLT627TqC/uVRd0HKmq8NXyebnNYxDoBi7wt8eTWrUrKXCOVaFq9x1kgag==}
 
-  happy-dom@20.0.5:
-    resolution: {integrity: sha512-AiqA0rfS7WR1kihXt9W9aA5LFLaOKzwiL+QoI7BkOQ0r21C7VHTOf4k8QNlnWYaHLhpI2tZzJPLV1lY1obDTmw==}
+  happy-dom@20.0.11:
+    resolution: {integrity: sha512-QsCdAUHAmiDeKeaNojb1OHOPF7NjcWPBR7obdu3NwH2a/oyQaLg5d0aaCy/9My6CdPChYF07dvz5chaXBGaD4g==}
     engines: {node: '>=20.0.0'}
 
   has-flag@4.0.0:
@@ -1490,6 +1490,7 @@ packages:
   source-map@0.8.0-beta.0:
     resolution: {integrity: sha512-2ymg6oRBpebeZi9UUNsgQ89bhx01TcTkmNTGnNO88imTmbSgy4nfujrgVEFKWpMTEGA11EDkTt7mqObTPdigIA==}
     engines: {node: '>= 8'}
+    deprecated: The work that was done in this beta branch won't be included in future versions
 
   stackback@0.0.2:
     resolution: {integrity: sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF32d5R1+VXdXveM0IBMJt8zfaxX1P3QhVwrYe+576+jkANtSS2mBbw==}
@@ -2201,7 +2202,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@20.19.22':
+  '@types/node@20.19.25':
     dependencies:
       undici-types: 6.21.0
 
@@ -2319,7 +2320,7 @@ snapshots:
       std-env: 3.10.0
       test-exclude: 7.0.1
       tinyrainbow: 2.0.0
-      vitest: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.5)(jsdom@27.0.0(postcss@8.5.6))
+      vitest: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.11)(jsdom@27.0.0(postcss@8.5.6))
     transitivePeerDependencies:
       - supports-color
 
@@ -2368,7 +2369,7 @@ snapshots:
       sirv: 3.0.2
       tinyglobby: 0.2.15
       tinyrainbow: 2.0.0
-      vitest: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.5)(jsdom@27.0.0(postcss@8.5.6))
+      vitest: 3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.11)(jsdom@27.0.0(postcss@8.5.6))
 
   '@vitest/utils@3.2.4':
     dependencies:
@@ -2726,9 +2727,9 @@ snapshots:
 
   graphemer@1.4.0: {}
 
-  happy-dom@20.0.5:
+  happy-dom@20.0.11:
     dependencies:
-      '@types/node': 20.19.22
+      '@types/node': 20.19.25
       '@types/whatwg-mimetype': 3.0.2
       whatwg-mimetype: 3.0.0
 
@@ -3291,7 +3292,7 @@ snapshots:
       '@types/node': 22.18.11
       fsevents: 2.3.3
 
-  vitest@3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.5)(jsdom@27.0.0(postcss@8.5.6)):
+  vitest@3.2.4(@types/node@22.18.11)(@vitest/ui@3.2.4)(happy-dom@20.0.11)(jsdom@27.0.0(postcss@8.5.6)):
     dependencies:
       '@types/chai': 5.2.2
       '@vitest/expect': 3.2.4
@@ -3319,7 +3320,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.18.11
       '@vitest/ui': 3.2.4(vitest@3.2.4)
-      happy-dom: 20.0.5
+      happy-dom: 20.0.11
       jsdom: 27.0.0(postcss@8.5.6)
     transitivePeerDependencies:
       - less
